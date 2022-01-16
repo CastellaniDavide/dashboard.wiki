@@ -1,7 +1,7 @@
 # DASHBOARD
 
 **Tags**
-*CSS, Python, Business Continuity, VM, ER Model*
+*CSS, Python, Business Continuity, VM, DB, ER Model*
 
 ## What needs to be done:
 
@@ -21,7 +21,7 @@
 
 ## How does it work:
 
-- magic.
+- Magic.
 
 ## Who are we:
 
