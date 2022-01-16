@@ -1,7 +1,7 @@
 # DASHBOARD
 
 **Tags**
-*CSS, Python, Business Continuity, ER Model*
+*CSS, Python, Business Continuity, VM, ER Model*
 
 ## What needs to be done:
 
