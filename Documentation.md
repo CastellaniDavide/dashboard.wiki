@@ -5,15 +5,7 @@
 
 ## BMC:
 
-![BMC](file:./BMC_Dashboard.png)
-
-## What needs to be done:
-
-- server preparation (DB creation, documentation), agent impovement, dashboard creation (website), notification services.
-
-## What we have done:
-
-- server preparation (installation VM, installation stack LAMP, Firewall setup, ER Model), agent adaptation.
+![BMC](./BMC_Dashboard.png)
 
 ## Project value:
 
@@ -21,11 +13,11 @@
 
 ## Why choose our service:
 
-- Because we are cool.
+- /
 
 ## How does it work:
 
-- Magic.
+- /
 
 ## Who are we:
 
