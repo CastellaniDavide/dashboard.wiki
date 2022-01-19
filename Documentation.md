@@ -18,7 +18,8 @@ Create a dashboard that shows the status of the services (database, webserver ..
 
 ## Who are we:
 
-Authors:![Tag](https://img.shields.io/badge/Castellani%20Davide-blue)
+Authors:
+![Tag](https://img.shields.io/badge/Castellani%20Davide-blue)
 ![Tag](https://img.shields.io/badge/Ciancetta%20Thomas-brightgreen)
 ![Tag](https://img.shields.io/badge/Giacomi%20Francesco-yellow)
 ![Tag](https://img.shields.io/badge/Scamperle%20Mattia-orange)
