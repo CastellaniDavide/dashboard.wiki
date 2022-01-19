@@ -1,7 +1,12 @@
 # DASHBOARD
 
 **Tags**
-*CSS, Python, Business Continuity, VM, DB, ER Model*
+*![Tag](https://img.shields.io/badge/CSS-blue)
+![Tag](https://img.shields.io/badge/Python-brightgreen)
+![Tag](https://img.shields.io/badge/Business%20Continuity-yellow)
+![Tag](https://img.shields.io/badge/VM-orange)
+![Tag](https://img.shields.io/badge/DB-purple)
+![Tag](https://img.shields.io/badge/ER%20Model-white)*
 
 ## BMC:
 
