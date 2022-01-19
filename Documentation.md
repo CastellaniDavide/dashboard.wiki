@@ -14,15 +14,7 @@
 
 ## Project value:
 
-- Create a dashboard that shows the status of the services (database, webserver ...) and notifies the administrator of any problems.
-
-## Why choose our service:
-
-- /
-
-## How does it work:
-
-- /
+Create a dashboard that shows the status of the services (database, webserver ...) and notifies the administrator of any problems.
 
 ## Who are we:
 
