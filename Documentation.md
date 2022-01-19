@@ -5,7 +5,7 @@
 
 ## BMC:
 
-![BMC](file:./BMC_Dashboard.png)
+![BMC](./BMC_Dashboard.png)
 
 ## What needs to be done:
 
