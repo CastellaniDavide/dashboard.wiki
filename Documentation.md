@@ -5,7 +5,7 @@
 
 ## BMC:
 
-![BMC](file:///C:/Users/franc/Desktop/BMC%20Dashboard.png)
+![BMC](file:./BMC_Dashboard.png)
 
 ## What needs to be done:
 
