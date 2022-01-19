@@ -3,6 +3,10 @@
 **Tags**
 *CSS, Python, Business Continuity, VM, DB, ER Model*
 
+## BMC:
+
+![BMC](file:///C:/Users/franc/Desktop/BMC%20Dashboard.png)
+
 ## What needs to be done:
 
 - server preparation (DB creation, documentation), agent impovement, dashboard creation (website), notification services.
